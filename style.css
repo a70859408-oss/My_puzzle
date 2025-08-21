@@ -1,0 +1,43 @@
+body {
+  font-family: "Cairo", sans-serif;
+  background: #f4f4f9;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.game-container {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+h1 { color: #333; }
+#puzzle-question { margin-bottom: 15px; }
+input {
+  padding: 10px;
+  width: 80%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.buttons { margin-top: 10px; }
+button {
+  margin: 5px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+button:hover { background: #45a049; }
+.score-board {
+  margin-top: 20px;
+  font-size: 18px;
+}
+#feedback { font-weight: bold; margin-top: 10px; }
+#hint { color: #888; margin-top: 5px; }
